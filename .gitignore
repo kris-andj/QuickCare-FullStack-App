@@ -1,0 +1,16 @@
+# Front (React/Vite)
+front/node_modules/
+front/dist/
+front/.env
+
+# Back (Spring Boot)
+back/target/
+back/.mvn/
+back/mvnw
+back/mvnw.cmd
+back/*.class
+
+# IDE
+.vscode/
+.idea/
+*.swp

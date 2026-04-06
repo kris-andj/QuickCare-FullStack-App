@@ -1,0 +1,342 @@
+{
+  "users": [
+    {
+      "id": "100",
+      "name": "Admin",
+      "email": "admin@quickcare.rs",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "1",
+      "name": "Marko Marković",
+      "email": "marko@gmail.com",
+      "healthCardNumber": "123456789",
+      "role": "patient"
+    },
+    {
+      "id": "2",
+      "name": "Dragan Dragić",
+      "email": "draganC@gmail.com",
+      "license": "ABC123",
+      "specialization": "Cardiology",
+      "role": "doctor",
+      "approved": false,
+      "image": "dr1.png"
+    },
+    {
+      "id": "3",
+      "name": "Ana Petrović",
+      "email": "ana@gmail.com",
+      "healthCardNumber": "987654321",
+      "role": "patient"
+    },
+    {
+      "id": "4",
+      "name": "Jovan Jovanović",
+      "email": "jovan@gmail.com",
+      "healthCardNumber": "456789123",
+      "role": "patient"
+    },
+    {
+      "id": "5",
+      "name": "Milica Marković",
+      "email": "milica@gmail.com",
+      "healthCardNumber": "321654987",
+      "role": "patient"
+    },
+    {
+      "id": "6",
+      "name": "Petar Petrov",
+      "email": "petarG@gmail.com",
+      "license": "DEF456",
+      "specialization": "Gastroenterology",
+      "role": "doctor",
+      "approved": true,
+      "image": "dr2.png"
+    },
+    {
+      "id": "7",
+      "name": "Marija Milić",
+      "email": "marijaO@gmail.com",
+      "license": "GHI789",
+      "specialization": "Otolaryngology",
+      "role": "doctor",
+      "approved": false,
+      "image": "dr1.png"
+    },
+    {
+      "id": "8",
+      "name": "Luka Lukić",
+      "email": "lukaGP@gmail.com",
+      "license": "JKL012",
+      "specialization": "General practitioner",
+      "role": "doctor",
+      "approved": false,
+      "image": "dr2.png"
+    },
+    {
+      "id": "9",
+      "name": "Sanja Savić",
+      "email": "sanjaE@gmail.com",
+      "license": "MNO345",
+      "specialization": "Endocrinology",
+      "role": "doctor",
+      "approved": false,
+      "image": "dr1.png"
+    },
+    {
+      "id": "10",
+      "name": "Tanja Tadić",
+      "email": "tanjaI@gmail.com",
+      "license": "PQR678",
+      "specialization": "Immunology",
+      "role": "doctor",
+      "approved": false,
+      "image": "dr2.png"
+    },
+    {
+      "id": "11",
+      "name": "Ivana Ilić",
+      "email": "ivana@gmail.com",
+      "healthCardNumber": "555555555",
+      "role": "patient"
+    },
+    {
+      "id": "12",
+      "name": "Nikola Nikolić",
+      "email": "nikola@gmail.com",
+      "healthCardNumber": "666666666",
+      "role": "patient"
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": "1",
+      "userId": "1",
+      "medication": "Lisinopril",
+      "dosage": "1x dnevno",
+      "status": "active",
+      "expirationDate": "2025-06-15"
+    },
+    {
+      "id": "6",
+      "userId": "11",
+      "medication": "Amlodipin",
+      "dosage": "1x dnevno",
+      "status": "expired",
+      "expirationDate": "2025-05-20"
+    },
+    {
+      "id": "7",
+      "userId": "12",
+      "medication": "Atorvastatin",
+      "dosage": "1x dnevno",
+      "status": "approved",
+      "expirationDate": "2025-06-01",
+      "doctorMessage": ""
+    },
+    {
+      "id": "2",
+      "userId": "1",
+      "medication": "Metformin",
+      "dosage": "2x dnevno",
+      "status": "expired",
+      "expirationDate": "2025-05-01"
+    },
+    {
+      "id": "3",
+      "userId": "3",
+      "medication": "Sestralin",
+      "dosage": "1x dnevno",
+      "status": "active",
+      "expirationDate": "2025-07-20"
+    },
+    {
+      "id": "4",
+      "userId": "4",
+      "medication": "Concor",
+      "dosage": "1x dnevno",
+      "status": "active",
+      "expirationDate": "2025-08-10"
+    },
+    {
+      "id": "5",
+      "userId": "5",
+      "medication": "Omeprazol",
+      "dosage": "1x dnevno",
+      "status": "rejected",
+      "expirationDate": "2025-09-05",
+      "doctorMessage": "lek ne treba nastavljati "
+    }
+  ],
+  "appointments": [
+    {
+      "id": "1",
+      "doctorId": "2",
+      "patientId": "1",
+      "date": "2025-06-15T10:00:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "2",
+      "doctorId": "6",
+      "patientId": "3",
+      "date": "2025-06-20T11:00:00",
+      "status": "pending"
+    },
+    {
+      "id": "3",
+      "doctorId": "7",
+      "patientId": "4",
+      "date": "2025-06-25T09:00:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "4",
+      "doctorId": "8",
+      "patientId": "5",
+      "date": "2025-07-01T14:00:00",
+      "status": "canceled"
+    },
+    {
+      "id": "5",
+      "doctorId": "9",
+      "patientId": "1",
+      "date": "2025-07-05T15:00:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "2e44",
+      "doctorId": "2",
+      "patientId": "1",
+      "date": "2025-06-19T14:50:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "ee63",
+      "doctorId": "9",
+      "patientId": "1",
+      "date": "2025-06-04T15:52:00",
+      "status": "rejected"
+    },
+    {
+      "id": "a592",
+      "doctorId": "6",
+      "patientId": "1",
+      "date": "2025-06-26T17:55:00",
+      "status": "pending"
+    },
+    {
+      "id": "86bc",
+      "doctorId": "6",
+      "patientId": "1",
+      "date": "2025-06-19T13:27:00",
+      "status": "pending"
+    },
+    {
+      "id": "07cb",
+      "doctorId": "8",
+      "patientId": "1",
+      "date": "2025-06-20T13:35:00",
+      "status": "pending"
+    },
+    {
+      "id": "d62f",
+      "doctorId": "9",
+      "patientId": "1",
+      "date": "2025-06-25T19:00:00",
+      "status": "rejected"
+    },
+    {
+      "id": "d2aa",
+      "doctorId": "2",
+      "patientId": "1",
+      "date": "2025-07-05T15:30:00.000Z",
+      "status": "pending"
+    },
+    {
+      "id": "8a86",
+      "doctorId": "6",
+      "patientId": "1",
+      "date": "2025-06-26T15:30:00.000Z",
+      "status": "pending"
+    },
+    {
+      "id": "660e",
+      "doctorId": "6",
+      "patientId": "1",
+      "date": "2025-06-25T22:00:00.000Z",
+      "status": "pending"
+    },
+    {
+      "id": "207e",
+      "doctorId": "10",
+      "patientId": "1",
+      "date": "2025-07-02T17:30:00.000Z",
+      "status": "pending"
+    },
+    {
+      "id": "2843",
+      "doctorId": "7",
+      "patientId": "1",
+      "date": "2025-07-04T13:00:00.000Z",
+      "status": "pending"
+    },
+    {
+      "id": "460e",
+      "doctorId": "7",
+      "patientId": "4",
+      "date": "2025-06-28T14:00:00.000Z",
+      "status": "pending"
+    },
+    {
+      "id": "b7bb",
+      "doctorId": "9",
+      "patientId": "1",
+      "date": "2025-06-23T16:00:00.000Z",
+      "status": "pending"
+    },
+    {
+      "id": "0235",
+      "doctorId": "9",
+      "patientId": "1",
+      "date": "2025-06-26T16:00:00.000Z",
+      "status": "pending"
+    },
+    {
+      "id": "b22c",
+      "doctorId": "9",
+      "patientId": "1",
+      "date": "2025-06-27T16:30:00.000Z",
+      "status": "pending"
+    }
+  ],
+  "clinics": [
+    {
+      "id": "1",
+      "name": "Health Plus Clinic",
+      "address": "12 Freedom Blvd, Belgrade"
+    },
+    {
+      "id": "2",
+      "name": "Viva Medica Clinic",
+      "address": "45 King Peter St, Novi Sad"
+    },
+    {
+      "id": "3",
+      "name": "Medikus Clinic",
+      "address": "8 Nikola Tesla St, Niš"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "1",
+      "message": "Site will be under maintenance on Sunday."
+    },
+    {
+      "id": "2",
+      "message": "New doctor joined our team!"
+    }
+  ]
+}
